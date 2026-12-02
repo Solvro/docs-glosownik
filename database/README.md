@@ -1,4 +1,4 @@
-# Processes
+# Database
 
 This section contains database diagram used for creating Prisma schematics.
 
